@@ -2,7 +2,9 @@
 data/
 
 # Ignore trained model files (optional, only if you want private)
-*.h5
+# Ignore trained models
+models/*.h5
+
 
 # Ignore notebook checkpoints
 *.ipynb_checkpoints/
