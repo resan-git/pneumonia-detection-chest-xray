@@ -1,0 +1,14 @@
+# Ignore dataset folder
+data/
+
+# Ignore trained model files (optional, only if you want private)
+*.h5
+
+# Ignore notebook checkpoints
+*.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+
+# OS files
+.DS_Store
